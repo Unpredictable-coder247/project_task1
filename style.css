@@ -1,0 +1,37 @@
+/*STYLE THE WEBPAGE*/
+body {background-image: url("images/background.gif");
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center;
+      width: 20%;
+      height: 50px;
+      
+    }
+
+/*Style the main title using HEX*/
+#main-title{color: #ff6600;
+            text-align: center;}
+
+/*Style the introduction using RGB*/
+.intro{ color: rgb(0, 128, 0);
+        font-size: 20px;}
+
+/*Style all h2 Headings*/
+h2{color: purple;}
+
+/*Style all Paragraphs*/
+p{ font-size: 18px;}
+
+/*Style all lists item*/
+li {color: darkred;}
+
+/*Style the footer*/
+#footer{text-align: center;
+        color: gray;
+        margin-top: 30px;}
+
+/*Hover effect on main Heading*/
+#main-title:hover{ color: red;}
+
+/*Hover effect on section heading*/
+h2:hover{color: orange;}
